@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeolit untuk Filter Air & Water Treatment | Panduan Teknis Industri</title>
+  <meta name="description" content="Panduan lengkap penggunaan zeolit alam dan sintetis untuk water treatment, filter air amonia, pertanian, dan industri. Spesifikasi, CEC, dan perbandingan jenis zeolit.">
+  <meta name="keywords" content="zeolit, zeolite, filter amonia, water treatment, media filter, zeolit alam, clinoptilolite">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sibaraindonesia.net/zeolit/">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --green: #2e7d52;
+      --light-green: #4caf82;
+      --pale: #a8d5b5;
+      --bg: #0d1f14;
+      --surface: #122018;
+      --card: #172b1f;
+      --text: #c8ddd0;
+      --muted: #6a897a;
+      --white: #f0f7f3;
+    }
+    body {
+      font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.85;
+    }
+    header {
+      background: linear-gradient(135deg, #0a1a0f 0%, #162b1e 60%, #0d2419 100%);
+      border-bottom: 3px solid var(--light-green);
+      padding: 3.5rem 2rem;
+      text-align: center;
+    }
+    .label {
+      display: inline-block;
+      border: 1px solid var(--light-green);
+      color: var(--light-green);
+      padding: 0.3rem 1.2rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      font-family: monospace;
+      margin-bottom: 1.5rem;
+    }
+    header h1 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      color: var(--white);
+      font-weight: normal;
+      margin-bottom: 1rem;
+    }
+    header p { color: var(--muted); max-width: 580px; margin: 0 auto; font-size: 1rem; }
+    .container { max-width: 860px; margin: 0 auto; padding: 2.5rem 2rem; }
+    h2 {
+      font-size: 1.4rem;
+      color: var(--light-green);
+      font-weight: normal;
+      margin: 2.5rem 0 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    h2::before { content: '◆'; font-size: 0.7rem; color: var(--green); }
+    h3 { font-size: 1.1rem; color: var(--pale); margin: 1.5rem 0 0.5rem; }
+    p { margin-bottom: 1rem; }
+    .info-box {
+      background: var(--card);
+      border: 1px solid var(--green);
+      border-radius: 4px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      font-size: 0.95rem;
+    }
+    .spec-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.75rem;
+      margin: 1.5rem 0;
+    }
+    .spec-item {
+      background: var(--card);
+      border-top: 2px solid var(--green);
+      padding: 1rem;
+      text-align: center;
+    }
+    .spec-item .num { font-size: 1.4rem; color: var(--light-green); }
+    .spec-item .desc { font-size: 0.8rem; color: var(--muted); margin-top: 0.2rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.9rem;
+    }
+    th {
+      background: var(--surface);
+      color: var(--pale);
+      text-align: left;
+      padding: 0.75rem 1rem;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-bottom: 2px solid var(--green);
+      font-weight: normal;
+    }
+    td { padding: 0.65rem 1rem; border-bottom: 1px solid #1e3a28; }
+    tr:hover td { background: rgba(76, 175, 130, 0.05); }
+    ul { padding-left: 1.5rem; margin-bottom: 1rem; }
+    li { margin-bottom: 0.4rem; }
+    .cta-box {
+      background: linear-gradient(135deg, var(--surface), var(--card));
+      border: 1px solid var(--light-green);
+      border-radius: 4px;
+      padding: 2rem;
+      margin: 3rem 0;
+      text-align: center;
+    }
+    .cta-box h3 { color: var(--white); font-size: 1.2rem; margin-bottom: 0.75rem; }
+    .cta-box p { color: var(--muted); margin-bottom: 1.5rem; font-size: 0.95rem; }
+    .cta-box a {
+      display: inline-block;
+      background: var(--green);
+      color: var(--white);
+      padding: 0.75rem 2rem;
+      text-decoration: none;
+      font-size: 0.9rem;
+      border-radius: 3px;
+      transition: background 0.2s;
+    }
+    .cta-box a:hover { background: var(--light-green); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      padding: 0.35rem 0.9rem;
+      border: 1px solid #1e3a28;
+      font-size: 0.85rem;
+      transition: all 0.2s;
+    }
+    .nav-links a:hover { color: var(--light-green); border-color: var(--green); }
+    footer {
+      background: #080f0a;
+      border-top: 1px solid #1e3a28;
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer a { color: var(--light-green); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="label">Media Filter Aluminosilikat</div>
+  <h1>Zeolit — Media Filtrasi Multifungsi</h1>
+  <p>Mineral aluminosilikat berpori dengan kemampuan pertukaran ion dan adsorpsi — panduan teknis untuk water treatment, akuakultur, dan aplikasi industri</p>
+</header>
+
+<div class="container">
+
+  <h2>Mengenal Zeolit</h2>
+  <p>Zeolit adalah mineral aluminosilikat hidrat dengan struktur kristal berpori tiga dimensi yang unik. Kerangka kristalnya terbentuk dari tetrahedral SiO₄ dan AlO₄ yang saling terhubung, menciptakan saluran dan rongga internal berukuran nano (3–10 Å).</p>
+  <p>Struktur ini memberikan tiga kemampuan utama zeolit: <strong>pertukaran ion</strong> (ion exchange), <strong>adsorpsi selektif</strong>, dan <strong>sifat molekular sieve</strong> (menyaring molekul berdasarkan ukuran). Tidak ada mineral lain yang menggabungkan ketiga sifat ini secara bersamaan.</p>
+
+  <div class="info-box">
+    <strong>Jenis Zeolit Paling Umum di Industri:</strong> Clinoptilolite (zeolit alam), Mordenite, Chabazite, ZSM-5 (sintetis), Zeolite A/X/Y (sintetis). Untuk water treatment di Indonesia, <em>clinoptilolite</em> alam dari deposit lokal adalah pilihan paling ekonomis.
+  </div>
+
+  <h2>Spesifikasi Teknis Zeolit Alam</h2>
+  <div class="spec-row">
+    <div class="spec-item">
+      <div class="num">70–85%</div>
+      <div class="desc">Kemurnian Zeolit</div>
+    </div>
+    <div class="spec-item">
+      <div class="num">1.5–2.5 meq/g</div>
+      <div class="desc">CEC (Cation Exchange Capacity)</div>
+    </div>
+    <div class="spec-item">
+      <div class="num">25–35 m²/g</div>
+      <div class="desc">Luas Permukaan BET</div>
+    </div>
+    <div class="spec-item">
+      <div class="num">2.0–2.2 g/cm³</div>
+      <div class="desc">Densitas Partikel</div>
+    </div>
+    <div class="spec-item">
+      <div class="num">3–9 Å</div>
+      <div class="desc">Ukuran Pori Efektif</div>
+    </div>
+    <div class="spec-item">
+      <div class="num">4–6 Mohs</div>
+      <div class="desc">Kekerasan</div>
+    </div>
+  </div>
+
+  <h2>Kemampuan Pertukaran Ion</h2>
+  <p>Muatan negatif pada kerangka aluminosilikat zeolit diseimbangkan oleh kation-kation yang dapat dipertukarkan (Na⁺, K⁺, Ca²⁺, Mg²⁺). Inilah dasar fungsi zeolit sebagai penyerap ion logam berat dan amonia.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Ion Kontaminan</th>
+        <th>Efisiensi Removal</th>
+        <th>Kondisi Optimal</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Amonia (NH₄⁺)</td><td>70–95%</td><td>pH 6–8, regenerasi NaCl</td></tr>
+      <tr><td>Mangan (Mn²⁺)</td><td>60–85%</td><td>pH &gt;7, konsentrasi rendah</td></tr>
+      <tr><td>Besi (Fe²⁺)</td><td>50–75%</td><td>Air tanah, pH 6.5–8</td></tr>
+      <tr><td>Timbal (Pb²⁺)</td><td>80–95%</td><td>pH 5–7, dosis PAC</td></tr>
+      <tr><td>Cesium (Cs⁺)</td><td>&gt;95%</td><td>Aplikasi nuklir</td></tr>
+      <tr><td>Stronsium (Sr²⁺)</td><td>70–90%</td><td>Air limbah radioaktif</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Aplikasi Utama dalam Industri</h2>
+
+  <h3>1. Penghilangan Amonia dari Air</h3>
+  <p>Zeolit clinoptilolite memiliki selektivitas sangat tinggi terhadap ion ammonium (NH₄⁺). Dalam aplikasi pengolahan air minum dan air limbah industri (terutama industri pupuk, peternakan, dan pengolahan ikan), zeolit mampu menurunkan kadar amonia dari ratusan mg/L hingga di bawah 1 mg/L.</p>
+  <p>Setelah kapasitas jenuh, zeolit dapat diregenerasi dengan larutan NaCl 2–5%, menjadikannya media yang sangat ekonomis untuk jangka panjang.</p>
+
+  <h3>2. Filter Air Tambak &amp; Akuakultur</h3>
+  <p>Dalam budidaya udang dan ikan intensif, akumulasi amonia dari sisa pakan dan kotoran ikan menjadi ancaman utama. Zeolit digunakan langsung di kolam atau dalam sistem resirkulasi (RAS) untuk menjaga kadar NH₃-N di bawah ambang batas kritis (0.02 mg/L untuk ikan sensitif).</p>
+
+  <h3>3. Pre-filter Besi &amp; Mangan</h3>
+  <p>Zeolit dapat digunakan sebagai alternatif atau pelengkap manganese greensand dalam sistem penyaringan besi dan mangan dari air tanah. Efektif pada pH di atas 6.5 dan konsentrasi besi hingga 5–10 mg/L.</p>
+
+  <h3>4. Aplikasi Pertanian</h3>
+  <p>Zeolit sebagai soil conditioner mampu meningkatkan kapasitas tukar kation (KTK) tanah, memperbaiki retensi air pada tanah berpasir, dan perlahan-lahan melepaskan unsur hara (slow-release fertilizer). Dosis umum 500–2.000 kg/ha tergantung jenis tanah.</p>
+
+  <h3>5. Pengolahan Gas &amp; Udara</h3>
+  <p>Zeolit sintetis (terutama Zeolite 13X dan ZSM-5) digunakan dalam sistem PSA (Pressure Swing Adsorption) untuk pemisahan nitrogen/oksigen, pengering udara industri, dan penangkapan CO₂.</p>
+
+  <h2>Ukuran Mesh untuk Water Treatment</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Mesh Size</th>
+        <th>Diameter (mm)</th>
+        <th>Penggunaan</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>4–8 mesh</td><td>2.4–4.8 mm</td><td>Kolam ikan / tambak (direct use)</td></tr>
+      <tr><td>8–16 mesh</td><td>1.2–2.4 mm</td><td>Filter vessel tekanan rendah</td></tr>
+      <tr><td>16–30 mesh</td><td>0.6–1.2 mm</td><td>Filter amonia, IPAL</td></tr>
+      <tr><td>Granule 1–3 mm</td><td>1–3 mm</td><td>Filter udara, pengering industri</td></tr>
+      <tr><td>Powder &lt;200 mesh</td><td>&lt;0.075 mm</td><td>Soil amendment, katalis</td></tr>
+    </tbody>
+  </table>
+
+  <div class="cta-box">
+    <h3>Butuh Zeolit untuk Water Treatment atau Akuakultur?</h3>
+    <p>Tim teknis PT Sibara Bestari Indonesia siap membantu menentukan jenis, ukuran, dan volume zeolit yang tepat untuk kebutuhan Anda.</p>
+    <a href="https://sibaraindonesia.net/zeolit/" target="_blank" rel="noopener">
+      Konsultasi &amp; Cek Harga Zeolit →
+    </a>
+  </div>
+
+  <h2>Produk Media Filter Lainnya</h2>
+  <div class="nav-links">
+    <a href="https://sibaraindonesia.net/pasir-silika/">Pasir Silika</a>
+    <a href="https://sibaraindonesia.net/karbon-aktif/">Karbon Aktif</a>
+    <a href="https://sibaraindonesia.net/manganese-greensand/">Manganese Greensand</a>
+    <a href="https://sibaraindonesia.net/antrasit/">Antrasit</a>
+    <a href="https://sibaraindonesia.net/">PT Sibara Bestari Indonesia</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>Panduan teknis zeolit sebagai referensi industri water treatment dan akuakultur Indonesia.</p>
+  <p style="margin-top: 0.5rem;">Informasi produk: <a href="https://sibaraindonesia.net/zeolit/">sibaraindonesia.net/zeolit/</a></p>
+</footer>
+
+</body>
+</html>

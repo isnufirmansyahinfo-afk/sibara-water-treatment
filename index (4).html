@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antrasit untuk Media Filter Air | Dual Media Filtration | Panduan Industri</title>
+  <meta name="description" content="Panduan teknis antrasit (anthracite) sebagai media filter air dalam sistem dual media dan multi media filtration. Spesifikasi, keunggulan vs pasir silika, dan cara instalasi.">
+  <meta name="keywords" content="antrasit, anthracite filter, media filter air, dual media filter, multi media filter, water treatment, filter karbon">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sibaraindonesia.net/antrasit/">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --coal: #1a1a2a;
+      --slate: #252535;
+      --blue: #5c8fca;
+      --ice: #9ec5e8;
+      --silver: #8a9aaa;
+      --text: #c8d4e0;
+      --muted: #6a7a8a;
+      --white: #eef2f8;
+      --border: #2a3a4a;
+    }
+    body {
+      font-family: 'Arial', Helvetica, sans-serif;
+      background: var(--coal);
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 0.95rem;
+    }
+    header {
+      background: linear-gradient(135deg, #0d0d1a 0%, #1a1a2e 50%, #0d1520 100%);
+      border-bottom: 3px solid var(--blue);
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(92, 143, 202, 0.1);
+      border: 1px solid var(--blue);
+      color: var(--blue);
+      padding: 0.3rem 1rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+    header h1 { font-size: clamp(1.7rem, 3.5vw, 2.7rem); color: var(--white); margin-bottom: 1rem; font-weight: 600; }
+    header p { color: var(--muted); max-width: 600px; margin: 0 auto; }
+    .container { max-width: 860px; margin: 0 auto; padding: 2.5rem 2rem; }
+    h2 { font-size: 1.35rem; color: var(--ice); margin: 2.5rem 0 1rem; font-weight: 600; padding-left: 0.75rem; border-left: 3px solid var(--blue); }
+    h3 { font-size: 1rem; color: var(--blue); margin: 1.5rem 0 0.5rem; font-weight: 600; }
+    p { margin-bottom: 1rem; }
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    @media (max-width: 540px) { .compare-grid { grid-template-columns: 1fr; } }
+    .compare-card {
+      background: var(--slate);
+      border: 1px solid var(--border);
+      padding: 1.5rem;
+    }
+    .compare-card h4 {
+      color: var(--ice);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .compare-card ul { padding-left: 1.2rem; }
+    .compare-card li { font-size: 0.9rem; margin-bottom: 0.3rem; }
+    .compare-card.highlight { border-color: var(--blue); }
+    .compare-card.highlight h4 { color: var(--blue); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.88rem;
+    }
+    th {
+      background: var(--slate);
+      color: var(--ice);
+      text-align: left;
+      padding: 0.7rem 1rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-bottom: 2px solid var(--blue);
+      font-weight: 600;
+    }
+    td { padding: 0.6rem 1rem; border-bottom: 1px solid var(--border); }
+    tr:hover td { background: rgba(92, 143, 202, 0.05); }
+    .layer-visual {
+      background: var(--slate);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      font-family: monospace;
+      font-size: 0.85rem;
+    }
+    .layer {
+      padding: 0.6rem 1rem;
+      margin-bottom: 0.3rem;
+      border-radius: 2px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .layer.anthracite { background: rgba(92, 143, 202, 0.15); color: var(--ice); }
+    .layer.silica { background: rgba(200, 169, 110, 0.15); color: #c8a96e; }
+    .layer.garnet { background: rgba(180, 60, 60, 0.15); color: #c87070; }
+    .layer.gravel { background: rgba(120, 120, 100, 0.15); color: #a0a080; }
+    .arrow { color: var(--blue); margin: 0.3rem 0; text-align: center; font-size: 1.2rem; }
+    .info-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      margin: 1.5rem 0;
+    }
+    .info-cell {
+      background: var(--slate);
+      padding: 1rem;
+      text-align: center;
+    }
+    .info-cell .val { font-size: 1.2rem; color: var(--ice); font-weight: 600; }
+    .info-cell .lbl { font-size: 0.75rem; color: var(--muted); margin-top: 0.2rem; }
+    ul { padding-left: 1.5rem; margin-bottom: 1rem; }
+    li { margin-bottom: 0.4rem; }
+    .cta-box {
+      background: linear-gradient(135deg, #0d0d1a, #1a1a2e);
+      border: 1px solid var(--blue);
+      padding: 2rem;
+      margin: 3rem 0;
+      text-align: center;
+    }
+    .cta-box h3 { color: var(--white); font-size: 1.2rem; margin-bottom: 0.75rem; }
+    .cta-box p { color: var(--muted); margin-bottom: 1.5rem; }
+    .cta-box a {
+      display: inline-block;
+      background: var(--blue);
+      color: var(--coal);
+      padding: 0.75rem 2rem;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: background 0.2s;
+    }
+    .cta-box a:hover { background: var(--ice); }
+    .nav { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0; }
+    .nav a {
+      color: var(--muted);
+      text-decoration: none;
+      padding: 0.35rem 0.9rem;
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+      transition: all 0.2s;
+    }
+    .nav a:hover { color: var(--ice); border-color: var(--blue); }
+    footer {
+      background: #0a0a14;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer a { color: var(--blue); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge">▪ Media Filter Batubara Antrasit ▪</div>
+  <h1>Antrasit — Media Dual &amp; Multi Media Filter</h1>
+  <p>Panduan teknis antrasit sebagai media lapisan atas dalam sistem dual media dan multimedia filtration untuk water treatment industri dan PDAM</p>
+</header>
+
+<div class="container">
+
+  <h2>Apa Itu Antrasit Filter?</h2>
+  <p>Antrasit adalah batubara dengan tingkat kematangan (rank) tertinggi, mengandung karbon hingga 86–97% dengan kandungan abu dan sulfur yang sangat rendah. Dalam konteks water treatment, antrasit filter adalah antrasit yang telah diproses (dicuci, dikeringkan, dan diklasifikasikan ukurannya) khusus untuk digunakan sebagai media filtrasi.</p>
+  <p>Keunggulan utama antrasit dibanding pasir silika murni adalah <strong>densitasnya yang lebih rendah</strong> (1.4–1.7 g/cm³ vs 2.65 g/cm³ pasir silika), sehingga antrasit "mengapung" di atas lapisan pasir silika dalam sistem dual media filter — menciptakan gradasi ukuran partikel yang meningkatkan efisiensi penyaringan secara dramatis.</p>
+
+  <h2>Spesifikasi Teknis Antrasit Filter</h2>
+  <div class="info-row">
+    <div class="info-cell"><div class="val">≥ 86%</div><div class="lbl">Kandungan Karbon Tetap</div></div>
+    <div class="info-cell"><div class="val">≤ 6%</div><div class="lbl">Kandungan Abu (Ash)</div></div>
+    <div class="info-cell"><div class="val">≤ 1%</div><div class="lbl">Kandungan Sulfur</div></div>
+    <div class="info-cell"><div class="val">1.4–1.7</div><div class="lbl">Specific Gravity (g/cm³)</div></div>
+    <div class="info-cell"><div class="val">2.5–3.5</div><div class="lbl">Kekerasan Mohs</div></div>
+    <div class="info-cell"><div class="val">≥ 90%</div><div class="lbl">Abrasion Resistance</div></div>
+  </div>
+
+  <h2>Ukuran Mesh untuk Water Treatment</h2>
+  <table>
+    <thead>
+      <tr><th>Grade</th><th>Ukuran Efektif</th><th>Uniformity Coeff.</th><th>Aplikasi</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Fine (8×16)</td><td>0.8 – 1.0 mm</td><td>≤ 1.5</td><td>Dual media bersama silika halus</td></tr>
+      <tr><td>Medium (8×12)</td><td>1.0 – 1.4 mm</td><td>≤ 1.5</td><td>Dual media standar, WTP</td></tr>
+      <tr><td>Coarse (4×8)</td><td>1.6 – 2.5 mm</td><td>≤ 1.6</td><td>Prefilter kasar, high flow rate</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Sistem Dual Media vs Single Media Filter</h2>
+  <div class="compare-grid">
+    <div class="compare-card">
+      <h4>🪨 Single Media (Pasir Silika Saja)</h4>
+      <ul>
+        <li>Filtrasi hanya di lapisan atas</li>
+        <li>Cepat tersumbat (blinding)</li>
+        <li>Run length lebih pendek</li>
+        <li>Backwash lebih sering</li>
+        <li>Biaya operasional lebih tinggi</li>
+        <li>Cocok: air baku bersih, skala kecil</li>
+      </ul>
+    </div>
+    <div class="compare-card highlight">
+      <h4>✅ Dual Media (Antrasit + Silika)</h4>
+      <ul>
+        <li>Filtrasi merata di seluruh kedalaman bed</li>
+        <li>Kapasitas tampung partikel 2–3× lebih besar</li>
+        <li>Run length lebih panjang</li>
+        <li>Backwash lebih jarang &amp; efisien</li>
+        <li>Kualitas effluen lebih konsisten</li>
+        <li>Cocok: WTP, PDAM, industri skala besar</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Susunan Lapisan Multimedia Filter</h2>
+  <p>Dalam sistem multimedia filter (tiga lapis atau lebih), susunan media dari atas ke bawah didasarkan pada densitas — yang ringan di atas, berat di bawah — sehingga setelah backwash, lapisan kembali ke posisi semula secara alami:</p>
+
+  <div class="layer-visual">
+    <div style="font-size:0.7rem; color: var(--muted); margin-bottom: 0.75rem;">← ARAH ALIRAN AIR (TOP → BOTTOM) →</div>
+    <div class="layer anthracite">
+      <span><strong>Antrasit</strong> (d = 1.4–1.7 g/cm³)</span>
+      <span>Ukuran: 1.0–2.5 mm | Tinggi: 30–45 cm</span>
+    </div>
+    <div class="layer silica">
+      <span><strong>Pasir Silika</strong> (d = 2.65 g/cm³)</span>
+      <span>Ukuran: 0.4–0.8 mm | Tinggi: 20–30 cm</span>
+    </div>
+    <div class="layer garnet">
+      <span><strong>Garnet / Ilmenite</strong> (d = 4.0–4.3 g/cm³) — Opsional</span>
+      <span>Ukuran: 0.2–0.4 mm | Tinggi: 10–15 cm</span>
+    </div>
+    <div class="layer gravel">
+      <span><strong>Gravel Support</strong></span>
+      <span>Ukuran: 3–20 mm | Tinggi: 15–20 cm</span>
+    </div>
+  </div>
+
+  <h2>Parameter Operasional</h2>
+  <table>
+    <thead>
+      <tr><th>Parameter</th><th>Single Media</th><th>Dual Media (Antrasit+Silika)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Laju Alir (SLR)</td><td>5–10 m/jam</td><td>10–15 m/jam</td></tr>
+      <tr><td>Panjang Run (Filter Cycle)</td><td>12–24 jam</td><td>24–48 jam</td></tr>
+      <tr><td>Backwash Rate</td><td>40–50 m/jam</td><td>40–50 m/jam</td></tr>
+      <tr><td>Turbiditas Masuk (maks)</td><td>10–30 NTU</td><td>20–50 NTU</td></tr>
+      <tr><td>Turbiditas Keluar (target)</td><td>&lt;1 NTU</td><td>&lt;0.5 NTU</td></tr>
+      <tr><td>TSS Removal</td><td>70–85%</td><td>85–95%</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Tips Pemilihan &amp; Instalasi</h2>
+  <ul>
+    <li>Pilih antrasit dengan <strong>Uniformity Coefficient ≤ 1.5</strong> untuk distribusi partikel yang seragam</li>
+    <li>Pastikan <strong>effective size antrasit minimal 2× effective size pasir silika</strong> di bawahnya untuk pemisahan lapisan yang baik</li>
+    <li>Lakukan backwash pertama minimal 15 menit sebelum filter beroperasi untuk membuang fine particles</li>
+    <li>Pasang flow control valve untuk menjaga laju filtrasi konstan — fluktuasi laju alir merusak struktur bed</li>
+    <li>Periksa tinggi bed setiap 6 bulan sekali dan tambahkan media jika susut &gt;10%</li>
+  </ul>
+
+  <div class="cta-box">
+    <h3>Butuh Antrasit untuk Dual Media Filter Anda?</h3>
+    <p>Konsultasikan kebutuhan desain filter, volume media, dan spesifikasi teknis dengan tim PT Sibara Bestari Indonesia.</p>
+    <a href="https://sibaraindonesia.net/antrasit/" target="_blank" rel="noopener">
+      Lihat Produk Antrasit →
+    </a>
+  </div>
+
+  <h2>Media Filter Lainnya dari Sibara</h2>
+  <div class="nav">
+    <a href="https://sibaraindonesia.net/pasir-silika/">Pasir Silika</a>
+    <a href="https://sibaraindonesia.net/karbon-aktif/">Karbon Aktif</a>
+    <a href="https://sibaraindonesia.net/zeolit/">Zeolit</a>
+    <a href="https://sibaraindonesia.net/manganese-greensand/">Manganese Greensand</a>
+    <a href="https://sibaraindonesia.net/">PT Sibara Bestari Indonesia</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>Panduan teknis antrasit sebagai media filter untuk referensi industri water treatment Indonesia.</p>
+  <p style="margin-top: 0.5rem;">Supplier: <a href="https://sibaraindonesia.net/antrasit/">sibaraindonesia.net/antrasit/</a></p>
+</footer>
+
+</body>
+</html>

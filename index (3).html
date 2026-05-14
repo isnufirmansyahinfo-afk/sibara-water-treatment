@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manganese Greensand untuk Filter Besi & Mangan | Panduan Teknis Water Treatment</title>
+  <meta name="description" content="Panduan teknis manganese greensand untuk menghilangkan besi (Fe), mangan (Mn), dan H2S dari air tanah. Prinsip oksidasi-katalitik, cara regenerasi, dan spesifikasi teknis lengkap.">
+  <meta name="keywords" content="manganese greensand, filter besi, filter mangan, iron filter, air tanah, water treatment, glauconite">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sibaraindonesia.net/manganese-greensand/">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --rust: #8b4513;
+      --amber: #d4892a;
+      --light-amber: #e8a84a;
+      --bg: #1a1208;
+      --surface: #221800;
+      --card: #2a1e08;
+      --text: #ddd0b8;
+      --muted: #8a7a5a;
+      --white: #f7f0e0;
+    }
+    body {
+      font-family: 'Verdana', Geneva, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 0.95rem;
+    }
+    header {
+      background: linear-gradient(160deg, #100a00, #251800, #1a0f00);
+      border-bottom: 4px solid var(--amber);
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      background: rgba(212, 137, 42, 0.15);
+      border: 1px solid var(--amber);
+      color: var(--amber);
+      padding: 0.25rem 1rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+    header h1 { font-size: clamp(1.6rem, 3.5vw, 2.6rem); color: var(--white); margin-bottom: 1rem; }
+    header p { color: var(--muted); max-width: 600px; margin: 0 auto; }
+    .container { max-width: 860px; margin: 0 auto; padding: 2.5rem 2rem; }
+    h2 { font-size: 1.35rem; color: var(--light-amber); margin: 2.5rem 0 1rem; font-weight: bold; }
+    h3 { font-size: 1rem; color: var(--amber); margin: 1.5rem 0 0.5rem; }
+    p { margin-bottom: 1rem; }
+    .warning-box {
+      background: rgba(139, 69, 19, 0.2);
+      border: 1px solid var(--rust);
+      border-left: 4px solid var(--amber);
+      padding: 1rem 1.5rem;
+      margin: 1.5rem 0;
+      font-size: 0.9rem;
+    }
+    .process-steps {
+      counter-reset: step;
+      margin: 1.5rem 0;
+    }
+    .step {
+      counter-increment: step;
+      background: var(--card);
+      border: 1px solid #3a2808;
+      margin-bottom: 1rem;
+      padding: 1rem 1rem 1rem 4rem;
+      position: relative;
+    }
+    .step::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 3rem;
+      background: var(--amber);
+      color: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+    .step h4 { color: var(--light-amber); margin-bottom: 0.3rem; font-size: 0.95rem; }
+    .step p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.9rem;
+    }
+    th {
+      background: var(--surface);
+      color: var(--amber);
+      text-align: left;
+      padding: 0.7rem 1rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-bottom: 2px solid var(--amber);
+    }
+    td { padding: 0.6rem 1rem; border-bottom: 1px solid #3a2808; }
+    tr:hover td { background: rgba(212, 137, 42, 0.05); }
+    ul { padding-left: 1.5rem; margin-bottom: 1rem; }
+    li { margin-bottom: 0.4rem; }
+    .cta-box {
+      background: linear-gradient(135deg, var(--surface), var(--card));
+      border: 1px solid var(--amber);
+      padding: 2rem;
+      margin: 3rem 0;
+      text-align: center;
+    }
+    .cta-box h3 { color: var(--white); font-size: 1.2rem; margin-bottom: 0.75rem; }
+    .cta-box p { color: var(--muted); margin-bottom: 1.5rem; }
+    .cta-box a {
+      display: inline-block;
+      background: var(--amber);
+      color: var(--bg);
+      padding: 0.75rem 2rem;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.9rem;
+      transition: background 0.2s;
+    }
+    .cta-box a:hover { background: var(--light-amber); }
+    .links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0; }
+    .links a {
+      color: var(--muted);
+      text-decoration: none;
+      padding: 0.35rem 0.9rem;
+      border: 1px solid #3a2808;
+      font-size: 0.85rem;
+      transition: all 0.2s;
+    }
+    .links a:hover { color: var(--amber); border-color: var(--amber); }
+    footer {
+      background: #100a00;
+      border-top: 1px solid #3a2808;
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer a { color: var(--amber); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="tag">Media Oksidasi Katalitik</div>
+  <h1>Manganese Greensand<br>Filter Besi, Mangan &amp; H₂S</h1>
+  <p>Panduan teknis lengkap penggunaan manganese greensand dalam sistem pengolahan air tanah — prinsip kerja, spesifikasi, dan cara regenerasi</p>
+</header>
+
+<div class="container">
+
+  <h2>Apa Itu Manganese Greensand?</h2>
+  <p>Manganese greensand adalah media filter alami berbasis mineral glauconite yang telah dilapisi dengan mangan dioksida (MnO₂). Lapisan MnO₂ inilah yang memberikan kemampuan oksidasi katalitik terhadap besi terlarut, mangan, dan hidrogen sulfida dalam air.</p>
+  <p>Berbeda dari media filter biasa yang hanya bekerja secara mekanis, manganese greensand bekerja melalui reaksi oksidasi-reduksi (redoks) — mengubah kontaminan terlarut (tidak kasat mata) menjadi partikel padat yang dapat disaring secara fisik.</p>
+
+  <div class="warning-box">
+    <strong>⚠️ Penting:</strong> Manganese greensand memerlukan agen oksidan (klorin atau kalium permanganat) untuk bekerja secara optimal. Tanpa regenerasi atau oksidasi yang cukup, kinerja media akan menurun signifikan dalam 3–6 bulan.
+  </div>
+
+  <h2>Prinsip Kerja — Reaksi Kimia</h2>
+
+  <h3>Reaksi Penghilangan Besi (Fe²⁺)</h3>
+  <p>Fe²⁺ (besi terlarut, tak berwarna) + MnO₂ → Fe(OH)₃ (endapan coklat) + Mn²⁺ yang diserap kembali oleh media. Reaksi ini mengubah besi larut menjadi ferric hydroxide padat yang terperangkap di bed filter.</p>
+
+  <h3>Reaksi Penghilangan Mangan (Mn²⁺)</h3>
+  <p>Mn²⁺ terlarut + MnO₂ (katalis) → MnO₂ padat yang mengendap. Mangan yang semula tak terdeteksi secara visual (pada konsentrasi &lt;1 mg/L) berubah menjadi partikel padat hitam yang tersaring.</p>
+
+  <h3>Reaksi Penghilangan H₂S</h3>
+  <p>H₂S (bau telur busuk) dioksidasi menjadi belerang (S) padat atau sulfat (SO₄²⁻) yang tidak berbau. Proses ini terjadi sangat cepat, membuat manganese greensand ideal untuk air tanah berbau.</p>
+
+  <h2>Spesifikasi Teknis</h2>
+  <table>
+    <thead>
+      <tr><th>Parameter</th><th>Nilai</th><th>Satuan</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Ukuran Efektif</td><td>0.30 – 0.35</td><td>mm</td></tr>
+      <tr><td>Uniformity Coefficient</td><td>≤ 1.60</td><td>—</td></tr>
+      <tr><td>Specific Gravity</td><td>2.4 – 2.8</td><td>g/cm³</td></tr>
+      <tr><td>Bulk Density</td><td>75 – 85</td><td>lb/ft³</td></tr>
+      <tr><td>MnO₂ Kandungan</td><td>≥ 12</td><td>%</td></tr>
+      <tr><td>Max. Temperatur</td><td>80</td><td>°C</td></tr>
+      <tr><td>pH Operasi</td><td>6.2 – 8.5</td><td>—</td></tr>
+      <tr><td>Max. Fe Kapasitas</td><td>15</td><td>mg/L (tanpa pre-klorinasi)</td></tr>
+      <tr><td>Max. Mn Kapasitas</td><td>3</td><td>mg/L</td></tr>
+      <tr><td>Max. H₂S Kapasitas</td><td>5</td><td>mg/L</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Mode Operasi</h2>
+
+  <h3>Mode 1: Continuous Regeneration (CR) — Pakai Klorin</h3>
+  <p>Klorin (NaOCl atau Cl₂) diinjeksikan sebelum filter bed secara terus-menerus. Klorin mengoksidasi Fe²⁺ dan Mn²⁺ sebelum masuk filter, sekaligus meregenerasi permukaan MnO₂ media secara otomatis. Mode ini paling umum untuk kapasitas besar dan konsentrasi besi/mangan tinggi.</p>
+
+  <h3>Mode 2: Intermittent Regeneration (IR) — Pakai KMnO₄</h3>
+  <p>Kalium permanganat (KMnO₄) digunakan secara periodik untuk meregenerasi media yang sudah jenuh. Cocok untuk kadar besi/mangan rendah-sedang dan sistem yang tidak ingin menggunakan klorin. Regenerasi dilakukan setiap 3–7 hari sekali.</p>
+
+  <h2>Langkah Instalasi Filter</h2>
+  <div class="process-steps">
+    <div class="step">
+      <h4>Gravel Support Layer</h4>
+      <p>Lapisan dasar kerikil silika (gravel) ukuran 3/4" – 1/8" setinggi 10–15 cm sebagai penyangga dan penunjang sistem underdrain.</p>
+    </div>
+    <div class="step">
+      <h4>Isi Manganese Greensand</h4>
+      <p>Isi filter vessel dengan manganese greensand. Tinggi bed minimum 76 cm (30"), optimal 90–100 cm untuk backwash yang efektif.</p>
+    </div>
+    <div class="step">
+      <h4>Backwash Awal</h4>
+      <p>Backwash selama 10–15 menit dengan laju 15–20 gpm/ft² untuk membuang fines dan mengklasifikasikan media sebelum operasi.</p>
+    </div>
+    <div class="step">
+      <h4>Kondisioning Media</h4>
+      <p>Pada mode IR: alirkan larutan KMnO₄ 0.5–1% melalui bed selama 30 menit untuk "charging" awal lapisan MnO₂.</p>
+    </div>
+    <div class="step">
+      <h4>Operasi Normal</h4>
+      <p>Set laju alir 3–5 gpm/ft², injeksikan oksidan sesuai mode yang dipilih. Monitor outlet Fe dan Mn secara berkala.</p>
+    </div>
+  </div>
+
+  <h2>Kapan Harus Mengganti Media?</h2>
+  <ul>
+    <li>Kualitas air outlet tidak memenuhi standar meskipun sudah diregenerasi</li>
+    <li>Pressure drop meningkat signifikan tanpa sebab yang jelas</li>
+    <li>Media tampak hancur atau banyak fine particles saat backwash</li>
+    <li>Usia pakai sudah &gt;5 tahun (dengan operasi normal)</li>
+    <li>MnO₂ coating habis terkikis (media berubah warna dari hijau tua ke abu-abu)</li>
+  </ul>
+
+  <div class="cta-box">
+    <h3>Butuh Manganese Greensand untuk Proyek Anda?</h3>
+    <p>Dapatkan produk manganese greensand berkualitas, konsultasi desain filter, dan dukungan teknis dari supplier terpercaya.</p>
+    <a href="https://sibaraindonesia.net/manganese-greensand/" target="_blank" rel="noopener">
+      Lihat Produk Manganese Greensand →
+    </a>
+  </div>
+
+  <h2>Media Filter Lainnya</h2>
+  <div class="links">
+    <a href="https://sibaraindonesia.net/pasir-silika/">Pasir Silika</a>
+    <a href="https://sibaraindonesia.net/karbon-aktif/">Karbon Aktif</a>
+    <a href="https://sibaraindonesia.net/zeolit/">Zeolit</a>
+    <a href="https://sibaraindonesia.net/antrasit/">Antrasit</a>
+    <a href="https://sibaraindonesia.net/">PT Sibara Bestari Indonesia</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>Referensi teknis media filter untuk industri water treatment dan pengolahan air tanah di Indonesia.</p>
+  <p style="margin-top: 0.5rem;">Supplier: <a href="https://sibaraindonesia.net/manganese-greensand/">sibaraindonesia.net/manganese-greensand/</a></p>
+</footer>
+
+</body>
+</html>
